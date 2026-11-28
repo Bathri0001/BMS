@@ -26,8 +26,5 @@ A modern, material-designed Android application to calculate Body Mass Score (BM
 3. Sync the project with Gradle files.
 4. Run on an Emulator or a physical Android device.
 
-## Screenshots
-*Coming Soon*
-
 ---
 Developed as a simple utility tool for health monitoring.
